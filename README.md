@@ -105,6 +105,5 @@ fn main() -> Result<(), Box> {
 
 License
 MIT OR Apache-2.0
-Copyright © 2025–2026 ShelfCat Solutions LLC. All rights reserved.
-Commercial licensing and institutional stewardship inquiries available.
-This README is ready for direct copy-paste into the root of the repository.
+Copyright © 2026 ShelfCat Solutions LLC. All rights reserved.
+Commercial licensing and institutional. 
