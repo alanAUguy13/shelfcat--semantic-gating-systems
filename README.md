@@ -106,4 +106,4 @@ fn main() -> Result<(), Box> {
 License
 MIT OR Apache-2.0
 Copyright © 2026 ShelfCat Solutions LLC. All rights reserved.
-Commercial licensing and institutional. The true semantic gating system. 
+Commercial licensing and institutional. 
